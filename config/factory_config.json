@@ -1,0 +1,14 @@
+{
+  "datasetVersion": "vX",
+  "modelVersion": "neural-3d-v1",
+  "sceneId": "factory-floor-01",
+  "standardProfile": "ISO-10218 + IEC-61508",
+  "maxFixIterations": 3,
+  "maxRetries": 3,
+  "tempLimitC": 85.0,
+  "vibrationLimit": 7.1,
+  "speedLimit": 1.5,
+  "minClearanceM": 0.35,
+  "outputDir": "data/output",
+  "baseBranch": "main"
+}

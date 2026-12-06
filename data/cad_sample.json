@@ -1,0 +1,9 @@
+{
+  "sceneId": "factory-floor-01",
+  "assets": [
+    {"id": "Conveyor_01", "type": "conveyor", "pos": [0, 0, 0], "size": [6, 1, 1]},
+    {"id": "RobotArm_02", "type": "robot-arm", "pos": [3, 2, 0], "size": [1, 1, 2]},
+    {"id": "PLC_01", "type": "plc", "pos": [-2, 2, 0], "size": [1, 1, 1]},
+    {"id": "Obstacle_01", "type": "pallet", "pos": [3, 3, 0], "size": [1, 1, 1]}
+  ]
+}
